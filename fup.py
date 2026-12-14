@@ -983,7 +983,7 @@ class Main(object):
                         ):
                             # we've got an HTTP request
                             match = re.compile(
-                                "^Host: ([a-zA-Z0-9\.\-:]+)\r?$",
+                                "^Host: ([a-zA-Z0-9.:-]+)\r?$",
                                 re.M
                             ).search(codecs.decode(data, "utf-8"))
                             if match:
